@@ -1,0 +1,107 @@
+BACKROOMS 2: SIX LEVELS — CREDITS & LICENSES
+All third-party media below is CC0 (public-domain dedication) or Public Domain.
+Audio was trimmed, filtered, pitch-shifted, layered, convolved with REAL recorded room impulse responses, peak-limited
+and re-encoded for the game (44.1 kHz; stereo 160-192 kbps beds/music, 128 kbps SFX). No synthesised sounds.
+
+MUSIC / AMBIENT BEDS
+ • John Bartmann — "blue-whale", "above-the-clouds", "aetherbells", "dark-highway",
+   "abandoned-subway", "after-hours", "dark-basement" — CC0 1.0 (via Wikimedia Commons / Free Music Archive)
+   https://commons.wikimedia.org/wiki/Category:John_Bartmann
+
+FIELD RECORDINGS
+ • "Indoor swimming pool - hall" — stephan (pdsounds.org), Public Domain
+   https://commons.wikimedia.org/wiki/File:Indoor_swimming_pool_hall.ogg
+ • "Shopping Mall, less crowded" — natalie (pdsounds.org), Public Domain
+   https://commons.wikimedia.org/wiki/File:Shopping_mall_less_crowded.ogg
+ • "Two Lane Road in Kelowna at Midnight" — Extemporalist, CC0 1.0
+   https://commons.wikimedia.org/wiki/File:Two_Lane_Road_in_Kelowna_at_Midnight.flac
+ • "Highway from Bridge, Center" — stephan (pdsounds.org), Public Domain
+   https://commons.wikimedia.org/wiki/File:Highway_from_bridge_center.ogg
+ • "Crickets Ambient Noise - loopable" — wolfgang, CC0 (OpenGameArt)
+   https://opengameart.org/content/crickets-ambient-noise-loopable
+ • "Dripping water loop" — qubodup, CC0 (OpenGameArt)
+   https://opengameart.org/content/dripping-water-loop
+
+POSITIONAL LOOP EMITTERS (in-world 3D sound sources, on the Ambience slider)
+ • "Water over rocks as tide recedes" — earthcalling (pdsounds.org), Public Domain — Pool Rooms water
+   https://commons.wikimedia.org/wiki/File:Water_over_rocks_as_tide_recedes.ogg
+ • "Buzzing parking ticket aparatus" — stephan (pdsounds.org), Public Domain — Street lamp ballast buzz
+   https://commons.wikimedia.org/wiki/File:Buzzing_parking_ticket_aparatus.ogg
+ • "MainsBrum50Hz" — Julo, Public Domain — Street lamp mains hum layer
+   https://commons.wikimedia.org/wiki/File:MainsBrum50Hz.ogg
+ • "Resident air-conditioned out door unit" — Ranch9613, CC0 1.0 — Indoor Suburbs AC condensers
+   https://commons.wikimedia.org/wiki/File:Resident_air-conditioned_out_door_unit.ogg
+ • The same AC-unit recording, pitched down, also drives the Warehouse roof vents, Ballroom ceiling HVAC and the
+   Warehouse building rumble (with the low-passed "Highway from Bridge" recording).
+
+SOUND EFFECTS
+ • Footsteps (stone/tile, concrete) — Fantozzi "Fantozzi's Footsteps (Grass/Sand & Stone)", CC0 (OpenGameArt)
+   https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+ • Footsteps (grass, carpet) and asphalt grit layer — Kenney "Impact Sounds", CC0 — https://kenney.nl/assets/impact-sounds
+ • Footsteps (hard floor, subway recording) — gboxmikefozzy "Footsteps", CC0 (OpenGameArt)
+   https://opengameart.org/content/footsteps-0
+ • Water splashes — qubodup "6 Short water splashes" (from pdsounds.org), CC0 / PD (OpenGameArt)
+   https://opengameart.org/content/6-short-water-splashes
+ • Payphone bell ring — cyberdyne "Crank movie telephone ringtone", CC0 (OpenGameArt)
+   https://opengameart.org/content/crank-movie-telephone-ringtone
+ • Door close — starninjas "4 Door Closes", CC0 (OpenGameArt) — https://opengameart.org/content/4-door-closes
+ • Iron door — themightyglider "Iron Door", CC0 (OpenGameArt) — https://opengameart.org/content/iron-door
+ • Metal creaks — stephan (pdsounds.org) "Rusty metal door clasp", "Metal cabinet door jarring",
+   "Door handle creaking", Public Domain (Wikimedia Commons)
+
+BALLROOM (Level 6) AUDIO
+ • Music — Claude Debussy, "Clair de lune" (Suite bergamasque), piano: Laurens Goedhart (2011), Public Domain
+   (Wikimedia Commons) — https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+   Processed for the game: the whole piece slowed to 0.55x with the pitch lowered (~9 min), softly low-passed, put in a
+   long hall built only from real impulse responses (Konsa concert hall x entrance aula x staircases, convolved together),
+   gently levelled, and looped with a 12 s crossfade. It fills the ballroom and swells under the chandelier (HRTF 3D).
+ • Carpet footsteps — Kenney "Impact Sounds" (footstep_carpet_000-004), CC0 — https://kenney.nl/assets/impact-sounds
+ • Bed/loops reuse the CC0/PD sources above: 50 Hz mains hum (Julo), muffled shopping-mall murmur (event hall),
+   the AC unit recording for HVAC, "Door handle creaking" for the chandelier,
+   John Bartmann "Dark Basement" (CC0) pad.
+
+REVERB (real room impulse responses, CC0)
+ • Kajahdus "Konsa" set — lehtoroni, CC0 1.0 — balloon-pop IRs recorded at the Helsinki Conservatory of Music
+   https://github.com/lehtoroni/kajahdus — Pool: STAIRS_1, Dream: AULA_2, Street: CAFE_1, Warehouse: AULA_1,
+   Suburbs: HALL_2, Ballroom: HALL_1 (and the Clair de lune hall above).
+
+3D MODELS (CC0) — Poly Haven, https://polyhaven.com
+ • "Chandelier 03" — Poly Haven, CC0 — https://polyhaven.com/a/Chandelier_03 (Ballroom chandelier; crystal material
+   replaced with a faceted glint shader; candle bulbs, crystal drops and bead swags added by us, CC0)
+
+TEXTURES (photo-scanned PBR materials, CC0) — ambientCG, https://ambientcg.com
+ • Tiles107, Tiles133A (Pool Rooms)
+ • Tiles105 (Dream Rooms walls & floor)
+ • Concrete034, Asphalt031, Grass004 (Street)
+ • Concrete042A, CorrugatedSteel005 (Warehouse)
+ • Marble012, Marble006, WoodSiding009, RoofingTiles013A, Bricks076C (Indoor Suburbs)
+ • Plaster001, Concrete034 (Ballroom walls, service corridor); Carpet013 pile scan (Ballroom carpet fibre, normal and
+   roughness). The burgundy damask/rosette pattern and border band are our own procedural artwork (tools/make_carpet.py), CC0.
+ • PaintedPlaster017 (Ballroom wall plaster), PaintedWood009C (painted mouldings, panels, beams),
+   Fabric026 (burgundy banquet-chair upholstery), Fabric062 (woven tablecloth) — Ballroom, v3
+   e.g. https://ambientcg.com/view?id=Tiles107 — all CC0 1.0
+
+TEXTURES (CC0) — Poly Haven, v4 additions
+ • "Rosewood Veneer 1" — Poly Haven, CC0 — https://polyhaven.com/a/rosewood_veneer1 (Ballroom wainscot, v4)
+ • "Dark Wood" — Poly Haven, CC0 — https://polyhaven.com/a/dark_wood (Ballroom coffers, trim, doors, v4)
+ • "Floral Jacquard" — Poly Haven, CC0 — https://polyhaven.com/a/floral_jacquard (Ballroom tablecloth, v4)
+ • "Velour Velvet" — Poly Haven, CC0 — https://polyhaven.com/a/velour_velvet (Ballroom chair upholstery, v4)
+ • "Concrete Floor Worn 001" — Poly Haven, CC0 — https://polyhaven.com/a/concrete_floor_worn_001 (Warehouse floor, v4)
+• "Garage Floor" — Poly Haven, CC0 — https://polyhaven.com/a/garage_floor (Warehouse floor, round 8: hairline cracks, chips)
+• "Concrete Floor Painted" — Poly Haven, CC0 — https://polyhaven.com/a/concrete_floor_painted (Warehouse floor flaky worn-coating detail layer, round 9)
+ • "Concrete Wall 008" — Poly Haven, CC0 — https://polyhaven.com/a/concrete_wall_008 (Warehouse tilt-up walls, v4)
+
+HDRI / SKY (CC0) — Poly Haven, https://polyhaven.com
+ • "Qwantani Night (Pure Sky)" — Greg Zaal & Jarod Guest — CC0 — https://polyhaven.com/a/qwantani_night_puresky
+   (Dream Rooms star sky; star field isolated and re-graded)
+ • "Qwantani Dusk 2 (Pure Sky)" — Greg Zaal & Jarod Guest — CC0 — https://polyhaven.com/a/qwantani_dusk_2_puresky
+   (Street twilight sky and bake light; re-graded to blue/violet)
+
+LIGHTING
+ • Global illumination baked offline with Blender 4.5 Cycles (GPL; output is unrestricted)
+   and denoised with Intel Open Image Denoise (Apache-2.0).
+ • Realtime stack (src/hyper.js, our own code, CC0): screen-space GI, screen-space reflections, volumetric light shafts,
+   eye adaptation and autofocus depth of field, layered over three.js GTAO, UnrealBloom and SMAA passes (MIT, bundled).
+
+CODE
+ • three.js — MIT License, © 2010-2026 three.js authors — https://threejs.org

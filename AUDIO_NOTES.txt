@@ -1,0 +1,23 @@
+BACKROOMS 2: SIX LEVELS — AUDIO NOTES (v2)
+Every sound is a real recording or real recorded music (CC0 / Public Domain). Nothing is synthesised:
+no generated noise, no ffmpeg echo effects. Rooms are real: each level's reverb is a REAL recorded impulse
+response (Kajahdus "Konsa" set, CC0) run through a WebAudio ConvolverNode, and the beds are convolved with
+real IRs at build time. Beds are stereo 160 kbps, music stereo 192 kbps, SFX/loops 128 kbps, all 44.1 kHz,
+peak-limited (no clipping), loops closed with equal-power crossfades (no seams). In-world sources use HRTF
+panning with inverse-distance falloff; a gentle limiter sits on the master bus.
+Full credits: in-game Credits tab and CREDITS.txt.
+
+LEVEL 1 POOL ROOMS    bed: real indoor pool hall + water lapping + drips in a tall tiled-stair IR, faint mains hum,
+                      low Bartmann "Blue Whale" pad. Steps: real shoe-on-stone (Fantozzi) + hard-floor layer, splashes in water.
+LEVEL 2 DREAM ROOMS   bed: Bartmann "Above the Clouds" slowed 0.82x + "Aetherbells" in the long entrance-hall IR, far murmur.
+                      Payphones ring (positional).
+LEVEL 3 THE STREET    bed: stereo midnight two-lane road + crickets + far highway rumble + low "Dark Highway" pad.
+                      Lamps buzz (ballast + mains hum, positional). Steps: stone/concrete on the sidewalk, + grit on asphalt, grass.
+LEVEL 4 WAREHOUSE     bed: building rumble (low-passed highway) + air handler (AC unit pitched down) + mains hum in a big
+                      aula IR + "Abandoned Subway" low pad. Roof vents (positional), metal creaks, distant iron door.
+LEVEL 5 SUBURBS       bed: shopping-mall murmur through walls + AC hum + "After Hours" muzak in a hall IR. AC condensers (positional).
+LEVEL 6 BALLROOM      MUSIC: Debussy "Clair de lune", Laurens Goedhart 2011 (PD) — the whole piece slowed 0.55x (~9 min),
+                      in a long hall made only from real IRs, levelled, looped. It plays as a room-filling feed PLUS an HRTF
+                      source at the chandelier, so it is clearly audible everywhere and swells under the chandelier.
+                      Measured (headless Chrome, file://): music 3-14 dB above the room tone at every point in the room.
+                      bed: mains hum + HVAC + far muffled event hall + low pad. Carpet steps (Kenney), concrete in the corridor.
